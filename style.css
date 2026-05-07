@@ -1,0 +1,108 @@
+/* Alap beállítások */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #111, #444);
+  color: white;
+  text-align: center;
+  padding: 30px 10px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+header p {
+  margin-top: 8px;
+  color: #ccc;
+}
+
+/* Főkép */
+body > img {
+  display: block;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Layout */
+.container {
+  display: flex;
+  max-width: 1000px;
+  margin: 20px auto;
+  gap: 20px;
+  padding: 0 10px;
+}
+
+/* Sidebar */
+.sidebar {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Main content */
+.main {
+  flex: 2;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Section */
+.section {
+  margin-bottom: 25px;
+}
+
+.section h2 {
+  border-left: 5px solid #111;
+  padding-left: 10px;
+  margin-bottom: 10px;
+}
+
+/* Listák */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+/* Képek */
+img {
+  border-radius: 8px;
+  margin-top: 8px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Projektek képei */
+.main ul img {
+  display: block;
+}
+
+/* Reszponzív (mobil) */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  body > img {
+    width: 80%;
+  }
+}
